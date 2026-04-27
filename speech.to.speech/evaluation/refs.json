@@ -1,0 +1,38 @@
+{
+    "audio/input/input_1769697609.webm": {
+        "asr_text": "مرحبا كيف حالك",
+        "mt_text": "Hola. ¿Cómo estás?"
+    },
+    "audio/input/input_1769701754.webm": {
+        "asr_text": "مرحباً يا صديقي",
+        "mt_text": "Hola, amigo."
+    },
+    "audio/input/input_1769701898.webm": {
+        "asr_text": "مرحبا كيف حالك يا صديقي",
+        "mt_text": "Hola. ¿Cómo estás, amigo?"
+    },
+    "audio/input/input_1769701931.webm": {
+        "asr_text": "مرحبا كيف حالك يا صديقي",
+        "mt_text": "Hola. ¿Cómo estás, amigo?"
+    },
+    "audio/input/input_1769701961.webm": {
+        "asr_text": "مرحباً",
+        "mt_text": "Hola."
+    },
+    "audio/input/input_1769701980.webm": {
+        "asr_text": "مرحباً يا صديق",
+        "mt_text": "Hola, amigo."
+    },
+    "audio/input/input_1769702063.webm": {
+        "asr_text": "Hola amigo.",
+        "mt_text": "مرحباً يا صديقي"
+    },
+    "audio/input/input_1769702211.webm": {
+        "asr_text": "مرحبا",
+        "mt_text": "Hola."
+    },
+    "audio/input/input_1769702257.webm": {
+        "asr_text": "سربت الماء",
+        "mt_text": "Me filtró el agua."
+    }
+}

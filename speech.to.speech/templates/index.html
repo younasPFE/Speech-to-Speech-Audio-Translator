@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Audio Translator</title>
+</head>
+<body>
+    <h1>Traducteur Audio</h1>
+    <form id="translateForm" enctype="multipart/form-data">
+        <label>Fichier audio (WAV) :</label>
+        <input type="file" name="file" accept=".wav" required><br><br>
+        <label>Langue source :</label>
+        <input type="text" name="source_lang" placeholder="ex: ar" required><br><br>
+        <label>Langue cible :</label>
+        <input type="text" name="target_lang" placeholder="ex: es" required><br><br>
+        <button type="submit">Traduire</button>
+    </form>
+
+    <audio id="resultAudio" controls style="display:none;"></audio>
+
+    <script>
+        const form = document.getElementById('translateForm');
+        const audio = document.getElementById('resultAudio');
+
+        form.addEventListener('submit', async (e) => {
+            e.preventDefault();
+            const formData = new FormData(form);
+
+            const response = await fetch('/translate/', {
+                method: 'POST',
+                body: formData
+            });
+
+            if(response.ok){
+                const blob = await response.blob();
+                audio.src = URL.createObjectURL(blob);
+                audio.style.display = 'block';
+                audio.play();
+            } else {
+                alert("Erreur lors de la traduction audio");
+            }
+        });
+    </script>
+</body>
+</html>

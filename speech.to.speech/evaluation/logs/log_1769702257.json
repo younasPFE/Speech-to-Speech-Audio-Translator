@@ -1,0 +1,15 @@
+{
+    "input_audio": "audio/input/input_1769702257.webm",
+    "clean_audio": "data/clean/clean_1769702257.wav",
+    "stats_json": "data/stats/stats_1769702257.json",
+    "asr_text": "سربت الماء",
+    "mt_text": "Me filtró el agua.",
+    "output_audio": "audio/output/output_1769702257.wav",
+    "source_lang": "ar",
+    "target_lang": "es",
+    "times": {
+        "asr": 3.1895551681518555,
+        "mt": 0.4129774570465088,
+        "tts": 0.5269114971160889
+    }
+}

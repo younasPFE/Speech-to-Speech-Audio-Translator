@@ -1,0 +1,15 @@
+{
+    "input_audio": "audio/input/input_1769698665.webm",
+    "clean_audio": "data/clean/clean_1769698665.wav",
+    "stats_json": "data/stats/stats_1769698665.json",
+    "asr_text": "مرحبا",
+    "mt_text": "Hola.",
+    "output_audio": "audio/output/output_1769698665.wav",
+    "source_lang": "ar",
+    "target_lang": "es",
+    "times": {
+        "asr": 7.9552202224731445,
+        "mt": 4.811950206756592,
+        "tts": 1.039724349975586
+    }
+}

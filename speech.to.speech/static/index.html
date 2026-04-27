@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Speech-to-Speech Translator</title>
+</head>
+<body>
+  <h2>Speech-to-Speech (Arabe ↔ Espagnol)</h2>
+
+  <label>Langue source:</label>
+  <select id="sourceLang">
+    <option value="ar">Arabe</option>
+    <option value="es">Espagnol</option>
+  </select>
+
+  <label>Langue cible:</label>
+  <select id="targetLang">
+    <option value="es">Espagnol</option>
+    <option value="ar">Arabe</option>
+  </select>
+
+  <br><br>
+  <button id="recordBtn">Enregistrer</button>
+  <button id="stopBtn">Stop</button>
+
+  <h4>Audio original :</h4>
+  <audio id="originalAudio" controls></audio>
+
+  <h4>Audio traduit :</h4>
+  <audio id="translatedAudio" controls></audio>
+
+  <script src="main.js"></script>
+</body>
+</html>
